@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Crop & Microorganisms Quiz | By Satu Roy</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  header {
+    background: linear-gradient(90deg, #22c55e, #3b82f6);
+    text-align: center;
+    padding: 25px 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+
+  header h1 {
+    font-size: 38px;
+    font-weight: 700;
+  }
+
+  header h2 {
+    font-size: 18px;
+    margin-top: 5px;
+    opacity: 0.9;
+  }
+
+  main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 15px;
+  }
+
+  .quiz-box {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    max-width: 850px;
+    width: 100%;
+    padding: 25px 30px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  }
+
+  .question {
+    margin-bottom: 20px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+  }
+
+  .question:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  .question p {
+    font-weight: 600;
+    font-size: 17px;
+    margin-bottom: 8px;
+  }
+
+  label {
+    display: block;
+    background: rgba(255,255,255,0.05);
+    padding: 8px 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  label:hover {
+    background: rgba(255,255,255,0.15);
+  }
+
+  button {
+    display: block;
+    margin: 30px auto 0;
+    padding: 12px 28px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #22c55e, #3b82f6);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+  }
+
+  button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #16a34a, #2563eb);
+  }
+
+  #result {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 22px;
+    font-weight: 600;
+  }
+
+  footer {
+    background: #0f172a;
+    text-align: center;
+    padding: 20px 10px;
+    border-top: 2px solid #1e293b;
+  }
+
+  footer h2 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #3b82f6;
+  }
+
+  footer p {
+    color: #94a3b8;
+    margin-top: 5px;
+    font-size: 15px;
+  }
+</style>
+</head>
+
+<body>
+  <header>
+    <h1>🌿 Crop & Microorganisms Quiz 🌿</h1>
+    <h2>Advanced Science Dashboard</h2>
+  </header>
+
+  <main>
+    <div class="quiz-box">
+      <form id="quizForm">
+        <div class="question">
+          <p>1. The process of loosening and turning the soil is called:</p>
+          <label><input type="radio" name="q1" value="a"> Sowing</label>
+          <label><input type="radio" name="q1" value="b"> Ploughing</label>
+          <label><input type="radio" name="q1" value="c"> Weeding</label>
+          <label><input type="radio" name="q1" value="d"> Irrigation</label>
+        </div>
+
+        <div class="question">
+          <p>2. Rhizobium bacteria help in:</p>
+          <label><input type="radio" name="q2" value="a"> Fixing nitrogen in soil</label>
+          <label><input type="radio" name="q2" value="b"> Decomposing plants</label>
+          <label><input type="radio" name="q2" value="c"> Producing antibiotics</label>
+          <label><input type="radio" name="q2" value="d"> Fermentation</label>
+        </div>
+
+        <div class="question">
+          <p>3. Which microorganism converts milk into curd?</p>
+          <label><input type="radio" name="q3" value="a"> Yeast</label>
+          <label><input type="radio" name="q3" value="b"> Lactobacillus</label>
+          <label><input type="radio" name="q3" value="c"> Virus</label>
+          <label><input type="radio" name="q3" value="d"> Rhizopus</label>
+        </div>
+
+        <div class="question">
+          <p>4. The process of supplying water to crops is known as:</p>
+          <label><input type="radio" name="q4" value="a"> Irrigation</label>
+          <label><input type="radio" name="q4" value="b"> Harvesting</label>
+          <label><input type="radio" name="q4" value="c"> Manuring</label>
+          <label><input type="radio" name="q4" value="d"> Ploughing</label>
+        </div>
+
+        <div class="question">
+          <p>5. Penicillin is an antibiotic obtained from:</p>
+          <label><input type="radio" name="q5" value="a"> Bacteria</label>
+          <label><input type="radio" name="q5" value="b"> Fungi</label>
+          <label><input type="radio" name="q5" value="c"> Virus</label>
+          <label><input type="radio" name="q5" value="d"> Protozoa</label>
+        </div>
+
+        <div class="question">
+          <p>6. Which microorganism causes malaria?</p>
+          <label><input type="radio" name="q6" value="a"> Plasmodium</label>
+          <label><input type="radio" name="q6" value="b"> Rhizopus</label>
+          <label><input type="radio" name="q6" value="c"> Lactobacillus</label>
+          <label><input type="radio" name="q6" value="d"> Yeast</label>
+        </div>
+
+        <div class="question">
+          <p>7. Which of these is a Kharif crop?</p>
+          <label><input type="radio" name="q7" value="a"> Rice</label>
+          <label><input type="radio" name="q7" value="b"> Wheat</label>
+          <label><input type="radio" name="q7" value="c"> Mustard</label>
+          <label><input type="radio" name="q7" value="d"> Gram</label>
+        </div>
+
+        <div class="question">
+          <p>8. The removal of unwanted plants is known as:</p>
+          <label><input type="radio" name="q8" value="a"> Sowing</label>
+          <label><input type="radio" name="q8" value="b"> Weeding</label>
+          <label><input type="radio" name="q8" value="c"> Harvesting</label>
+          <label><input type="radio" name="q8" value="d"> Spraying</label>
+        </div>
+
+        <div class="question">
+          <p>9. Yeast is used in the production of:</p>
+          <label><input type="radio" name="q9" value="a"> Bread and alcohol</label>
+          <label><input type="radio" name="q9" value="b"> Antibiotics</label>
+          <label><input type="radio" name="q9" value="c"> Vaccines</label>
+          <label><input type="radio" name="q9" value="d"> Vinegar only</label>
+        </div>
+
+        <div class="question">
+          <p>10. The process of separating grain from chaff is called:</p>
+          <label><input type="radio" name="q10" value="a"> Winnowing</label>
+          <label><input type="radio" name="q10" value="b"> Threshing</label>
+          <label><input type="radio" name="q10" value="c"> Sieving</label>
+          <label><input type="radio" name="q10" value="d"> Sorting</label>
+        </div>
+
+        <button type="button" onclick="checkAnswers()">Submit Quiz</button>
+      </form>
+
+      <div id="result"></div>
+    </div>
+  </main>
+
+  <footer>
+    <h2>MADE BY SATU ROY</h2>
+    <p>© 2025 | Professional Science Quiz Dashboard</p>
+  </footer>
+
+<script>
+function checkAnswers() {
+  const correctAnswers = {
+    q1: "b", q2: "a", q3: "b", q4: "a", q5: "b",
+    q6: "a", q7: "a", q8: "b", q9: "a", q10: "a"
+  };
+  let score = 0;
+  for (let key in correctAnswers) {
+    const selected = document.querySelector(`input[name="${key}"]:checked`);
+    if (selected && selected.value === correctAnswers[key]) score++;
+  }
+
+  const result = document.getElementById("result");
+  if (score === 10)
+    result.innerHTML = `🌟 Perfect! You scored ${score}/10 — Excellent work, Scientist!`;
+  else if (score >= 7)
+    result.innerHTML = `👏 Great Job! You scored ${score}/10 — Keep it up!`;
+  else if (score >= 4)
+    result.innerHTML = `🙂 You scored ${score}/10 — Revise and try again.`;
+  else
+    result.innerHTML = `😅 You scored ${score}/10 — Keep learning and improving!`;
+}
+</script>
+
+</body>
+</html>
